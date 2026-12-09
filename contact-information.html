@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Information</title>
+    
+</head>
+<body class="contact-page">
+    <header class="header">
+    <div class="logo">
+        <a href="index.html">
+            
+    <img src="logo.png" class="logo" alt="wesite logo">
+
+        </a>
+
+    </div>
+
+
+
+
+    
+
+<nav>
+      <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="training.html">Training</a>
+        <a href="news-events.html">News and Events</a>
+         <a href="contact-information.html">Contact Information</a>
+        <a href="membership-pricing.html">Membership Pricing</a>
+</nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Contact Information</h1>
+    </section>
+
+    <main>
+
+        <section class="contact-form">
+            <h2>Contact Form</h2>
+
+            <form>
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="address1">Address line 1</label>
+                <input type="text" id="address1" name="address1" required>
+
+
+                <label for="address2">Address line 2</label>
+                <input type="text" id="address2" name="address2" required>
+
+                <label for="address3">Address line 3</label>
+                <input type="text" id="address3" name="address3" >
+
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required>
+
+                <label for="postcode">Postcode</label>
+                <input type="text" id="postcode" name="postcode" required>
+
+                
+
+
+
+                 <button type="submit">Submit</button>
+
+
+            </form>
+            
+          
+
+            <p id="thank-you" class="thank-you" hidden>
+                Thank You! Your details have been sent. We'll be in touch soon.
+            </p>
+        </section>
+
+        <div class="contact-row">
+            <section class="contact-box email-box">
+                <h2>Email us at</h2>
+                <a href="mailto:citigym@outlook.com">citigym@outlook.com</a>
+            </section>
+             <section class="contact-box map-box">
+                <h2>Find us at</h2>
+                <p class="map-address">Stranmillis, Belfast</p>
+
+                <iframe width="100%" height="300" style="border:0;" src="https://www.openstreetmap.org/export/embed.html?bbox=-5.9400%2C54.5650%2C-5.9237%2C54.5738&layer=mapnik&marker=54.569393%2C-5.931864" title="Map of CitiGym, Stranmillis, Belfast"></iframe>
+            </section>
+
+          
+
+           
+                
+                
+            </section>
+        </div>
+
+        
+                
+    </main>
+
+    <script>
+        const form = document.querySelector(".contact-form form");
+        const thankYou = document.getElementById("thank-you");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            form.reset();
+            thankYou.hidden = false;
+
+        });
+    </script>
+</body>
+</html>
